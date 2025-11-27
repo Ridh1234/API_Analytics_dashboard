@@ -1,0 +1,56 @@
+{
+  "summary": {
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "created_at": "2025-11-26T17:12:16.808777Z",
+    "duration_s_total": 0.278573
+  },
+  "passed_tests": [
+    "tests/test_edge_cases.py::test_empty_input",
+    "tests/test_edge_cases.py::test_single_valid_entry",
+    "tests/test_edge_cases.py::test_malformed_entries_ignored",
+    "tests/test_function.py::test_analyze_api_logs_basic_sample",
+    "tests/test_integration.py::test_integration_with_sample_small_file",
+    "tests/test_performance.py::test_performance_10k_under_2s"
+  ],
+  "results": [
+    {
+      "nodeid": "tests/test_edge_cases.py::test_empty_input",
+      "outcome": "passed",
+      "duration_s": 0.00025239994283765554,
+      "sections": []
+    },
+    {
+      "nodeid": "tests/test_edge_cases.py::test_single_valid_entry",
+      "outcome": "passed",
+      "duration_s": 0.00044079998042434454,
+      "sections": []
+    },
+    {
+      "nodeid": "tests/test_edge_cases.py::test_malformed_entries_ignored",
+      "outcome": "passed",
+      "duration_s": 0.0003521000035107136,
+      "sections": []
+    },
+    {
+      "nodeid": "tests/test_function.py::test_analyze_api_logs_basic_sample",
+      "outcome": "passed",
+      "duration_s": 0.0015953000402078032,
+      "sections": []
+    },
+    {
+      "nodeid": "tests/test_integration.py::test_integration_with_sample_small_file",
+      "outcome": "passed",
+      "duration_s": 0.0008119000121951103,
+      "sections": []
+    },
+    {
+      "nodeid": "tests/test_performance.py::test_performance_10k_under_2s",
+      "outcome": "passed",
+      "duration_s": 0.27512010000646114,
+      "sections": []
+    }
+  ]
+}
