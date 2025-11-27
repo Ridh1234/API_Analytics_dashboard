@@ -1,0 +1,1080 @@
+{
+  "summary": {
+    "total_requests": 10000,
+    "time_range": {
+      "start": "2025-01-15T08:00:05.935Z",
+      "end": "2025-01-16T14:29:47.473Z"
+    },
+    "avg_response_time_ms": 367.52,
+    "error_rate_percentage": 5.7
+  },
+  "endpoint_stats": [
+    {
+      "endpoint": "/api/analytics",
+      "request_count": 664,
+      "avg_response_time_ms": 700.47,
+      "slowest_request_ms": 2463,
+      "fastest_request_ms": 400,
+      "error_count": 17,
+      "most_common_status": 200
+    },
+    {
+      "endpoint": "/api/auth",
+      "request_count": 1194,
+      "avg_response_time_ms": 273.67,
+      "slowest_request_ms": 1208,
+      "fastest_request_ms": 150,
+      "error_count": 90,
+      "most_common_status": 204
+    },
+    {
+      "endpoint": "/api/comments",
+      "request_count": 1024,
+      "avg_response_time_ms": 160.21,
+      "slowest_request_ms": 569,
+      "fastest_request_ms": 90,
+      "error_count": 21,
+      "most_common_status": 200
+    },
+    {
+      "endpoint": "/api/payments",
+      "request_count": 1990,
+      "avg_response_time_ms": 443.76,
+      "slowest_request_ms": 2098,
+      "fastest_request_ms": 200,
+      "error_count": 257,
+      "most_common_status": 200
+    },
+    {
+      "endpoint": "/api/posts",
+      "request_count": 1311,
+      "avg_response_time_ms": 221.56,
+      "slowest_request_ms": 923,
+      "fastest_request_ms": 100,
+      "error_count": 53,
+      "most_common_status": 204
+    },
+    {
+      "endpoint": "/api/reports",
+      "request_count": 534,
+      "avg_response_time_ms": 1386.73,
+      "slowest_request_ms": 5303,
+      "fastest_request_ms": 801,
+      "error_count": 22,
+      "most_common_status": 204
+    },
+    {
+      "endpoint": "/api/search",
+      "request_count": 1559,
+      "avg_response_time_ms": 314.67,
+      "slowest_request_ms": 3081,
+      "fastest_request_ms": 150,
+      "error_count": 73,
+      "most_common_status": 204
+    },
+    {
+      "endpoint": "/api/users",
+      "request_count": 1724,
+      "avg_response_time_ms": 182.52,
+      "slowest_request_ms": 814,
+      "fastest_request_ms": 80,
+      "error_count": 37,
+      "most_common_status": 201
+    }
+  ],
+  "performance_issues": [
+    {
+      "type": "slow_endpoint",
+      "endpoint": "/api/analytics",
+      "avg_response_time_ms": 700.47,
+      "threshold_ms": 500,
+      "severity": "medium"
+    },
+    {
+      "type": "high_error_rate",
+      "endpoint": "/api/auth",
+      "error_rate_percentage": 7.54,
+      "severity": "medium"
+    },
+    {
+      "type": "high_error_rate",
+      "endpoint": "/api/payments",
+      "error_rate_percentage": 12.91,
+      "severity": "high"
+    },
+    {
+      "type": "slow_endpoint",
+      "endpoint": "/api/reports",
+      "avg_response_time_ms": 1386.73,
+      "threshold_ms": 1000,
+      "severity": "high"
+    }
+  ],
+  "recommendations": [
+    "Investigate /api/analytics performance (avg 700ms exceeds 500ms threshold)",
+    "Alert: /api/auth has 7.54% error rate",
+    "Alert: /api/payments has 12.91% error rate",
+    "Investigate /api/reports performance (avg 1386ms exceeds 1000ms threshold)"
+  ],
+  "hourly_distribution": {
+    "00:00": 453,
+    "01:00": 292,
+    "02:00": 209,
+    "03:00": 165,
+    "04:00": 125,
+    "05:00": 83,
+    "06:00": 74,
+    "07:00": 49,
+    "08:00": 564,
+    "09:00": 563,
+    "10:00": 567,
+    "11:00": 541,
+    "12:00": 540,
+    "13:00": 511,
+    "14:00": 506,
+    "15:00": 524,
+    "16:00": 531,
+    "17:00": 526,
+    "18:00": 541,
+    "19:00": 516,
+    "20:00": 495,
+    "21:00": 580,
+    "22:00": 549,
+    "23:00": 496
+  },
+  "top_users_by_requests": [
+    {
+      "user_id": "user_000198",
+      "request_count": 812
+    },
+    {
+      "user_id": "user_000254",
+      "request_count": 491
+    },
+    {
+      "user_id": "user_000086",
+      "request_count": 357
+    },
+    {
+      "user_id": "user_000096",
+      "request_count": 276
+    },
+    {
+      "user_id": "user_000255",
+      "request_count": 238
+    }
+  ],
+  "cost_analysis": {
+    "total_cost_usd": 8.74666,
+    "cost_breakdown": {
+      "request_costs": 1,
+      "execution_costs": 7.35047,
+      "memory_costs": 0.39619
+    },
+    "cost_by_endpoint": [
+      {
+        "endpoint": "/api/analytics",
+        "total_cost": 1.061808,
+        "cost_per_request": 0.001599
+      },
+      {
+        "endpoint": "/api/auth",
+        "total_cost": 0.786872,
+        "cost_per_request": 0.000659
+      },
+      {
+        "endpoint": "/api/comments",
+        "total_cost": 0.44126,
+        "cost_per_request": 0.000431
+      },
+      {
+        "endpoint": "/api/payments",
+        "total_cost": 2.060322,
+        "cost_per_request": 0.001035
+      },
+      {
+        "endpoint": "/api/posts",
+        "total_cost": 0.776744,
+        "cost_per_request": 0.000592
+      },
+      {
+        "endpoint": "/api/reports",
+        "total_cost": 1.586372,
+        "cost_per_request": 0.002971
+      },
+      {
+        "endpoint": "/api/search",
+        "total_cost": 1.213622,
+        "cost_per_request": 0.000778
+      },
+      {
+        "endpoint": "/api/users",
+        "total_cost": 0.81966,
+        "cost_per_request": 0.000475
+      }
+    ],
+    "optimization_potential_usd": 1.21325
+  },
+  "anomalies": [
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/payments",
+      "timestamp": "2025-01-16T01:40:00Z",
+      "baseline_avg_ms": 443.76,
+      "window_avg_ms": 918.5,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/payments",
+      "timestamp": "2025-01-16T04:20:00Z",
+      "baseline_avg_ms": 443.76,
+      "window_avg_ms": 1169,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/payments",
+      "timestamp": "2025-01-16T06:00:00Z",
+      "baseline_avg_ms": 443.76,
+      "window_avg_ms": 1438,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/payments",
+      "timestamp": "2025-01-16T08:20:00Z",
+      "baseline_avg_ms": 443.76,
+      "window_avg_ms": 1158,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-15T08:55:00Z",
+      "normal_rate": 2,
+      "actual_rate": 9,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-15T09:15:00Z",
+      "normal_rate": 2,
+      "actual_rate": 7,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-15T09:35:00Z",
+      "normal_rate": 2,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-15T09:45:00Z",
+      "normal_rate": 2,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-15T11:55:00Z",
+      "normal_rate": 2,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-15T14:35:00Z",
+      "normal_rate": 2,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-15T15:00:00Z",
+      "normal_rate": 2,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-15T16:30:00Z",
+      "normal_rate": 2,
+      "actual_rate": 7,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-15T17:10:00Z",
+      "normal_rate": 2,
+      "actual_rate": 7,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-15T18:00:00Z",
+      "normal_rate": 2,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-15T18:10:00Z",
+      "normal_rate": 2,
+      "actual_rate": 8,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-15T21:35:00Z",
+      "normal_rate": 2,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-15T22:05:00Z",
+      "normal_rate": 2,
+      "actual_rate": 8,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-15T22:40:00Z",
+      "normal_rate": 2,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-16T07:55:00Z",
+      "baseline_avg_ms": 700.47,
+      "window_avg_ms": 1542,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/posts",
+      "timestamp": "2025-01-15T10:35:00Z",
+      "normal_rate": 4,
+      "actual_rate": 11,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/posts",
+      "timestamp": "2025-01-15T13:30:00Z",
+      "normal_rate": 4,
+      "actual_rate": 12,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/posts",
+      "timestamp": "2025-01-16T01:35:00Z",
+      "baseline_avg_ms": 221.56,
+      "window_avg_ms": 515,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/posts",
+      "timestamp": "2025-01-16T07:15:00Z",
+      "baseline_avg_ms": 221.56,
+      "window_avg_ms": 736,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/users",
+      "timestamp": "2025-01-15T21:40:00Z",
+      "normal_rate": 5,
+      "actual_rate": 15,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/users",
+      "timestamp": "2025-01-15T22:20:00Z",
+      "normal_rate": 5,
+      "actual_rate": 15,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/users",
+      "timestamp": "2025-01-15T22:40:00Z",
+      "normal_rate": 5,
+      "actual_rate": 17,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/users",
+      "timestamp": "2025-01-16T04:00:00Z",
+      "baseline_avg_ms": 182.52,
+      "window_avg_ms": 378,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/users",
+      "timestamp": "2025-01-16T06:35:00Z",
+      "baseline_avg_ms": 182.52,
+      "window_avg_ms": 404,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/auth",
+      "timestamp": "2025-01-15T14:10:00Z",
+      "normal_rate": 3,
+      "actual_rate": 10,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/auth",
+      "timestamp": "2025-01-15T17:45:00Z",
+      "normal_rate": 3,
+      "actual_rate": 12,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/auth",
+      "timestamp": "2025-01-15T17:50:00Z",
+      "normal_rate": 3,
+      "actual_rate": 10,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/auth",
+      "timestamp": "2025-01-15T19:00:00Z",
+      "normal_rate": 3,
+      "actual_rate": 10,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/auth",
+      "timestamp": "2025-01-15T19:40:00Z",
+      "normal_rate": 3,
+      "actual_rate": 10,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/auth",
+      "timestamp": "2025-01-15T21:00:00Z",
+      "normal_rate": 3,
+      "actual_rate": 10,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/auth",
+      "timestamp": "2025-01-15T22:20:00Z",
+      "normal_rate": 3,
+      "actual_rate": 12,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/auth",
+      "timestamp": "2025-01-15T23:30:00Z",
+      "normal_rate": 3,
+      "actual_rate": 11,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/auth",
+      "timestamp": "2025-01-16T04:00:00Z",
+      "baseline_avg_ms": 273.67,
+      "window_avg_ms": 892,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/auth",
+      "timestamp": "2025-01-16T07:15:00Z",
+      "baseline_avg_ms": 273.67,
+      "window_avg_ms": 578,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/auth",
+      "timestamp": "2025-01-16T14:20:00Z",
+      "baseline_avg_ms": 273.67,
+      "window_avg_ms": 808,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/search",
+      "timestamp": "2025-01-15T14:45:00Z",
+      "baseline_avg_ms": 314.67,
+      "window_avg_ms": 674,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/search",
+      "timestamp": "2025-01-15T15:50:00Z",
+      "normal_rate": 4,
+      "actual_rate": 13,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/search",
+      "timestamp": "2025-01-15T21:15:00Z",
+      "normal_rate": 4,
+      "actual_rate": 13,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/search",
+      "timestamp": "2025-01-15T21:35:00Z",
+      "normal_rate": 4,
+      "actual_rate": 15,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/search",
+      "timestamp": "2025-01-16T03:45:00Z",
+      "baseline_avg_ms": 314.67,
+      "window_avg_ms": 848,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/comments",
+      "timestamp": "2025-01-15T09:30:00Z",
+      "baseline_avg_ms": 160.21,
+      "window_avg_ms": 340,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/comments",
+      "timestamp": "2025-01-15T10:00:00Z",
+      "normal_rate": 3,
+      "actual_rate": 11,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/comments",
+      "timestamp": "2025-01-15T11:30:00Z",
+      "normal_rate": 3,
+      "actual_rate": 11,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/comments",
+      "timestamp": "2025-01-15T12:40:00Z",
+      "baseline_avg_ms": 160.21,
+      "window_avg_ms": 439,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/comments",
+      "timestamp": "2025-01-15T15:40:00Z",
+      "normal_rate": 3,
+      "actual_rate": 11,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/comments",
+      "timestamp": "2025-01-15T15:55:00Z",
+      "normal_rate": 3,
+      "actual_rate": 9,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/comments",
+      "timestamp": "2025-01-15T16:10:00Z",
+      "normal_rate": 3,
+      "actual_rate": 9,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/comments",
+      "timestamp": "2025-01-15T17:35:00Z",
+      "normal_rate": 3,
+      "actual_rate": 10,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/comments",
+      "timestamp": "2025-01-16T04:00:00Z",
+      "baseline_avg_ms": 160.21,
+      "window_avg_ms": 458,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/comments",
+      "timestamp": "2025-01-16T09:50:00Z",
+      "baseline_avg_ms": 160.21,
+      "window_avg_ms": 396,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T09:05:00Z",
+      "baseline_avg_ms": 1386.73,
+      "window_avg_ms": 3705.5,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T09:20:00Z",
+      "normal_rate": 1,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T09:35:00Z",
+      "normal_rate": 1,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T10:00:00Z",
+      "normal_rate": 1,
+      "actual_rate": 5,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T10:35:00Z",
+      "normal_rate": 1,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T12:00:00Z",
+      "normal_rate": 1,
+      "actual_rate": 5,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T12:50:00Z",
+      "baseline_avg_ms": 1386.73,
+      "window_avg_ms": 2979,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T12:55:00Z",
+      "normal_rate": 1,
+      "actual_rate": 5,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T14:20:00Z",
+      "normal_rate": 1,
+      "actual_rate": 5,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T14:35:00Z",
+      "normal_rate": 1,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T14:50:00Z",
+      "normal_rate": 1,
+      "actual_rate": 5,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T16:15:00Z",
+      "normal_rate": 1,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T16:50:00Z",
+      "normal_rate": 1,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T17:05:00Z",
+      "normal_rate": 1,
+      "actual_rate": 5,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T17:10:00Z",
+      "normal_rate": 1,
+      "actual_rate": 5,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T17:20:00Z",
+      "normal_rate": 1,
+      "actual_rate": 5,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T18:05:00Z",
+      "normal_rate": 1,
+      "actual_rate": 5,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T18:20:00Z",
+      "normal_rate": 1,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T21:15:00Z",
+      "normal_rate": 1,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T22:05:00Z",
+      "normal_rate": 1,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T23:40:00Z",
+      "normal_rate": 1,
+      "actual_rate": 5,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T23:45:00Z",
+      "normal_rate": 1,
+      "actual_rate": 5,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-15T23:55:00Z",
+      "normal_rate": 1,
+      "actual_rate": 5,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-16T00:15:00Z",
+      "normal_rate": 1,
+      "actual_rate": 8,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-16T00:50:00Z",
+      "baseline_avg_ms": 1386.73,
+      "window_avg_ms": 3410,
+      "severity": "high"
+    },
+    {
+      "type": "request_spike",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-16T02:05:00Z",
+      "normal_rate": 1,
+      "actual_rate": 6,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/reports",
+      "timestamp": "2025-01-16T04:20:00Z",
+      "baseline_avg_ms": 1386.73,
+      "window_avg_ms": 2804,
+      "severity": "high"
+    }
+  ],
+  "ui_aux": {
+    "endpointHourAvgMs": {
+      "/api/payments": {
+        "08:00": 461.02,
+        "09:00": 498.06,
+        "10:00": 487.78,
+        "11:00": 417.53,
+        "12:00": 435.52,
+        "13:00": 448.82,
+        "14:00": 458.79,
+        "15:00": 439.68,
+        "16:00": 421.5,
+        "17:00": 413.84,
+        "18:00": 428.34,
+        "19:00": 436.66,
+        "20:00": 422,
+        "21:00": 465.39,
+        "22:00": 423.28,
+        "23:00": 439.02,
+        "00:00": 462.46,
+        "01:00": 402.57,
+        "02:00": 364.29,
+        "03:00": 414.5,
+        "04:00": 541.7,
+        "05:00": 490,
+        "06:00": 496.59,
+        "07:00": 461.75
+      },
+      "/api/analytics": {
+        "08:00": 720.31,
+        "09:00": 639.98,
+        "10:00": 703.34,
+        "11:00": 724.26,
+        "12:00": 667.28,
+        "13:00": 766.44,
+        "14:00": 675.34,
+        "15:00": 675.24,
+        "16:00": 671.76,
+        "17:00": 652.95,
+        "18:00": 681.82,
+        "19:00": 649.63,
+        "20:00": 719.29,
+        "21:00": 687.97,
+        "22:00": 713.49,
+        "23:00": 768.41,
+        "00:00": 686.96,
+        "01:00": 795.25,
+        "02:00": 724.28,
+        "03:00": 677.6,
+        "04:00": 820.3,
+        "05:00": 771.75,
+        "06:00": 636.5,
+        "07:00": 1091.33
+      },
+      "/api/posts": {
+        "08:00": 211.76,
+        "09:00": 215.23,
+        "10:00": 231.37,
+        "11:00": 223.81,
+        "12:00": 220.38,
+        "13:00": 234.78,
+        "14:00": 215.61,
+        "15:00": 228.08,
+        "16:00": 220.53,
+        "17:00": 213.78,
+        "18:00": 237.34,
+        "19:00": 213.79,
+        "20:00": 221.03,
+        "21:00": 205.16,
+        "22:00": 218.56,
+        "23:00": 201.95,
+        "00:00": 239.26,
+        "01:00": 215.26,
+        "02:00": 247.27,
+        "03:00": 201.81,
+        "04:00": 219.78,
+        "05:00": 225.5,
+        "06:00": 248.88,
+        "07:00": 351.6
+      },
+      "/api/users": {
+        "08:00": 178.43,
+        "09:00": 190.14,
+        "10:00": 171.32,
+        "11:00": 199.26,
+        "12:00": 190.46,
+        "13:00": 176,
+        "14:00": 175.41,
+        "15:00": 197.91,
+        "16:00": 182.64,
+        "17:00": 183.18,
+        "18:00": 177.29,
+        "19:00": 182.18,
+        "20:00": 186.24,
+        "21:00": 190.65,
+        "22:00": 173.93,
+        "23:00": 174.6,
+        "00:00": 173.83,
+        "01:00": 172.96,
+        "02:00": 179.22,
+        "03:00": 187.63,
+        "04:00": 226.65,
+        "05:00": 165.14,
+        "06:00": 157.1,
+        "07:00": 138.67
+      },
+      "/api/auth": {
+        "08:00": 272.32,
+        "09:00": 272.12,
+        "10:00": 263.67,
+        "11:00": 255.84,
+        "12:00": 248.83,
+        "13:00": 269.96,
+        "14:00": 300.33,
+        "15:00": 290.1,
+        "16:00": 275.69,
+        "17:00": 264.64,
+        "18:00": 276.13,
+        "19:00": 259.94,
+        "20:00": 299.23,
+        "21:00": 297.65,
+        "22:00": 261.88,
+        "23:00": 272.85,
+        "00:00": 265.07,
+        "01:00": 260,
+        "02:00": 293.92,
+        "03:00": 269.41,
+        "04:00": 299.73,
+        "05:00": 262.44,
+        "06:00": 250.18,
+        "07:00": 314.14
+      },
+      "/api/search": {
+        "08:00": 324.94,
+        "09:00": 286.85,
+        "10:00": 278.55,
+        "11:00": 305.47,
+        "12:00": 318.24,
+        "13:00": 307.32,
+        "14:00": 375.82,
+        "15:00": 291.2,
+        "16:00": 302.71,
+        "17:00": 319.28,
+        "18:00": 316.55,
+        "19:00": 309.65,
+        "20:00": 315.6,
+        "21:00": 364.38,
+        "22:00": 278.79,
+        "23:00": 342.84,
+        "00:00": 306.99,
+        "01:00": 318.85,
+        "02:00": 286.05,
+        "03:00": 389.05,
+        "04:00": 286.11,
+        "05:00": 290,
+        "06:00": 280.77,
+        "07:00": 315
+      },
+      "/api/comments": {
+        "08:00": 151.14,
+        "09:00": 154.69,
+        "10:00": 152.05,
+        "11:00": 164.19,
+        "12:00": 175.47,
+        "13:00": 166.79,
+        "14:00": 176.77,
+        "15:00": 160.49,
+        "16:00": 157.02,
+        "17:00": 154.04,
+        "18:00": 149.12,
+        "19:00": 166.51,
+        "20:00": 151.49,
+        "21:00": 155.25,
+        "22:00": 158.15,
+        "23:00": 149.09,
+        "00:00": 165.71,
+        "01:00": 178.93,
+        "02:00": 168.71,
+        "03:00": 158.1,
+        "04:00": 192.93,
+        "05:00": 164.45,
+        "06:00": 147.29,
+        "07:00": 151.8
+      },
+      "/api/reports": {
+        "08:00": 1338.03,
+        "09:00": 1519.89,
+        "10:00": 1319.53,
+        "11:00": 1233.25,
+        "12:00": 1449.19,
+        "13:00": 1309.14,
+        "14:00": 1257.68,
+        "15:00": 1388.77,
+        "16:00": 1311.54,
+        "17:00": 1524.84,
+        "18:00": 1368.51,
+        "19:00": 1339.53,
+        "20:00": 1463.17,
+        "21:00": 1491.22,
+        "22:00": 1477.35,
+        "23:00": 1401.03,
+        "00:00": 1410.92,
+        "01:00": 1325.5,
+        "02:00": 1355.88,
+        "03:00": 1242.82,
+        "04:00": 1693.83,
+        "05:00": 1726,
+        "06:00": 1153,
+        "07:00": 1338.43
+      }
+    }
+  }
+}

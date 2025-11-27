@@ -1,0 +1,2956 @@
+{
+  "summary": {
+    "total_requests": 250000,
+    "time_range": {
+      "start": "2025-01-15T08:00:00.652Z",
+      "end": "2025-01-17T07:00:42.993Z"
+    },
+    "avg_response_time_ms": 368.06,
+    "error_rate_percentage": 5.62
+  },
+  "endpoint_stats": [
+    {
+      "endpoint": "/api/analytics",
+      "request_count": 16783,
+      "avg_response_time_ms": 706.34,
+      "slowest_request_ms": 5871,
+      "fastest_request_ms": 400,
+      "error_count": 511,
+      "most_common_status": 200
+    },
+    {
+      "endpoint": "/api/auth",
+      "request_count": 29655,
+      "avg_response_time_ms": 277.58,
+      "slowest_request_ms": 3461,
+      "fastest_request_ms": 150,
+      "error_count": 2392,
+      "most_common_status": 204
+    },
+    {
+      "endpoint": "/api/comments",
+      "request_count": 25464,
+      "avg_response_time_ms": 160.32,
+      "slowest_request_ms": 1495,
+      "fastest_request_ms": 90,
+      "error_count": 626,
+      "most_common_status": 200
+    },
+    {
+      "endpoint": "/api/payments",
+      "request_count": 50687,
+      "avg_response_time_ms": 446.39,
+      "slowest_request_ms": 5846,
+      "fastest_request_ms": 200,
+      "error_count": 6237,
+      "most_common_status": 204
+    },
+    {
+      "endpoint": "/api/posts",
+      "request_count": 33989,
+      "avg_response_time_ms": 224.85,
+      "slowest_request_ms": 3102,
+      "fastest_request_ms": 100,
+      "error_count": 1043,
+      "most_common_status": 204
+    },
+    {
+      "endpoint": "/api/reports",
+      "request_count": 12741,
+      "avg_response_time_ms": 1399.65,
+      "slowest_request_ms": 13418,
+      "fastest_request_ms": 800,
+      "error_count": 495,
+      "most_common_status": 201
+    },
+    {
+      "endpoint": "/api/search",
+      "request_count": 38387,
+      "avg_response_time_ms": 313.08,
+      "slowest_request_ms": 4229,
+      "fastest_request_ms": 150,
+      "error_count": 1851,
+      "most_common_status": 204
+    },
+    {
+      "endpoint": "/api/users",
+      "request_count": 42294,
+      "avg_response_time_ms": 182.66,
+      "slowest_request_ms": 2097,
+      "fastest_request_ms": 80,
+      "error_count": 883,
+      "most_common_status": 204
+    }
+  ],
+  "performance_issues": [
+    {
+      "type": "slow_endpoint",
+      "endpoint": "/api/analytics",
+      "avg_response_time_ms": 706.34,
+      "threshold_ms": 500,
+      "severity": "medium"
+    },
+    {
+      "type": "high_error_rate",
+      "endpoint": "/api/auth",
+      "error_rate_percentage": 8.07,
+      "severity": "medium"
+    },
+    {
+      "type": "high_error_rate",
+      "endpoint": "/api/payments",
+      "error_rate_percentage": 12.3,
+      "severity": "high"
+    },
+    {
+      "type": "slow_endpoint",
+      "endpoint": "/api/reports",
+      "avg_response_time_ms": 1399.65,
+      "threshold_ms": 1000,
+      "severity": "high"
+    }
+  ],
+  "recommendations": [
+    "Investigate /api/analytics performance (avg 706ms exceeds 500ms threshold)",
+    "Alert: /api/auth has 8.07% error rate",
+    "Alert: /api/payments has 12.3% error rate",
+    "Investigate /api/reports performance (avg 1399ms exceeds 1000ms threshold)"
+  ],
+  "hourly_distribution": {
+    "00:00": 8772,
+    "01:00": 8832,
+    "02:00": 8567,
+    "03:00": 8648,
+    "04:00": 8747,
+    "05:00": 8520,
+    "06:00": 8620,
+    "07:00": 8532,
+    "08:00": 16145,
+    "09:00": 14619,
+    "10:00": 13709,
+    "11:00": 13150,
+    "12:00": 12422,
+    "13:00": 11757,
+    "14:00": 11149,
+    "15:00": 10913,
+    "16:00": 10369,
+    "17:00": 10196,
+    "18:00": 9894,
+    "19:00": 9565,
+    "20:00": 9380,
+    "21:00": 9467,
+    "22:00": 9086,
+    "23:00": 8941
+  },
+  "top_users_by_requests": [
+    {
+      "user_id": "user_000520",
+      "request_count": 3381
+    },
+    {
+      "user_id": "user_002418",
+      "request_count": 3227
+    },
+    {
+      "user_id": "user_011709",
+      "request_count": 1519
+    },
+    {
+      "user_id": "user_002889",
+      "request_count": 1282
+    },
+    {
+      "user_id": "user_000725",
+      "request_count": 1268
+    }
+  ],
+  "cost_analysis": {
+    "total_cost_usd": 218.956744,
+    "cost_breakdown": {
+      "request_costs": 25,
+      "execution_costs": 184.028214,
+      "memory_costs": 9.92853
+    },
+    "cost_by_endpoint": [
+      {
+        "endpoint": "/api/analytics",
+        "total_cost": 27.030842,
+        "cost_per_request": 0.001611
+      },
+      {
+        "endpoint": "/api/auth",
+        "total_cost": 19.777378,
+        "cost_per_request": 0.000667
+      },
+      {
+        "endpoint": "/api/comments",
+        "total_cost": 10.979118,
+        "cost_per_request": 0.000431
+      },
+      {
+        "endpoint": "/api/payments",
+        "total_cost": 52.743106,
+        "cost_per_request": 0.001041
+      },
+      {
+        "endpoint": "/api/posts",
+        "total_cost": 20.363692,
+        "cost_per_request": 0.000599
+      },
+      {
+        "endpoint": "/api/reports",
+        "total_cost": 38.180516,
+        "cost_per_request": 0.002997
+      },
+      {
+        "endpoint": "/api/search",
+        "total_cost": 29.759414,
+        "cost_per_request": 0.000775
+      },
+      {
+        "endpoint": "/api/users",
+        "total_cost": 20.122678,
+        "cost_per_request": 0.000476
+      }
+    ],
+    "optimization_potential_usd": 29.850828
+  },
+  "anomalies": [
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/users",
+      "timestamp": "2025-01-17T06:10:00Z",
+      "baseline_avg_ms": 182.66,
+      "window_avg_ms": 404,
+      "severity": "high"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "08:15-08:20",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "09:45-09:50",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "11:05-11:10",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "12:45-12:50",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "13:15-13:20",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "14:45-14:50",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "15:00-15:05",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "15:35-15:40",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "15:50-15:55",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "18:30-18:35",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "18:55-19:00",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "19:15-19:20",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "19:20-19:25",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "20:00-20:05",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "22:10-22:15",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "22:20-22:25",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "22:25-22:30",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "22:45-22:50",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "23:30-23:35",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "00:50-00:55",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "01:05-01:10",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "01:45-01:50",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "02:10-02:15",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "02:50-02:55",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "03:10-03:15",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "03:50-03:55",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "04:40-04:45",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "07:10-07:15",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/auth",
+      "time_window": "07:30-07:35",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/posts",
+      "time_window": "22:35-22:40",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/posts",
+      "timestamp": "2025-01-16T20:15:00Z",
+      "baseline_avg_ms": 224.85,
+      "window_avg_ms": 512.78,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/posts",
+      "timestamp": "2025-01-17T00:00:00Z",
+      "baseline_avg_ms": 224.85,
+      "window_avg_ms": 622.33,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/posts",
+      "timestamp": "2025-01-17T01:50:00Z",
+      "baseline_avg_ms": 224.85,
+      "window_avg_ms": 529,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/posts",
+      "timestamp": "2025-01-17T04:10:00Z",
+      "baseline_avg_ms": 224.85,
+      "window_avg_ms": 736,
+      "severity": "high"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:00-08:05",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:05-08:10",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:10-08:15",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:15-08:20",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:20-08:25",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:25-08:30",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:30-08:35",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:35-08:40",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:40-08:45",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:45-08:50",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:50-08:55",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:55-09:00",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:00-09:05",
+      "error_count": 25,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:05-09:10",
+      "error_count": 23,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:10-09:15",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:15-09:20",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:20-09:25",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:25-09:30",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:30-09:35",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:35-09:40",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:40-09:45",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:45-09:50",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:50-09:55",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:55-10:00",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:00-10:05",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:05-10:10",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:10-10:15",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:15-10:20",
+      "error_count": 26,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:20-10:25",
+      "error_count": 25,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:25-10:30",
+      "error_count": 27,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:35-10:40",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:40-10:45",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:45-10:50",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:50-10:55",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:55-11:00",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "11:00-11:05",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "11:05-11:10",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "11:10-11:15",
+      "error_count": 24,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "11:15-11:20",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "11:20-11:25",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "11:25-11:30",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "11:35-11:40",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "11:40-11:45",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "11:45-11:50",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "11:50-11:55",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "11:55-12:00",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "12:00-12:05",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "12:05-12:10",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "12:10-12:15",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "12:15-12:20",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "12:20-12:25",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "12:25-12:30",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "12:30-12:35",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "12:35-12:40",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "12:40-12:45",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "12:45-12:50",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "12:50-12:55",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "12:55-13:00",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "13:00-13:05",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "13:05-13:10",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "13:10-13:15",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "13:15-13:20",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "13:20-13:25",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "13:25-13:30",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "13:30-13:35",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "13:35-13:40",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "13:40-13:45",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "13:45-13:50",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "13:50-13:55",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "13:55-14:00",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "14:00-14:05",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "14:05-14:10",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "14:10-14:15",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "14:15-14:20",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "14:25-14:30",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "14:30-14:35",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "14:35-14:40",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "14:40-14:45",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "14:45-14:50",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "14:50-14:55",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "14:55-15:00",
+      "error_count": 25,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "15:00-15:05",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "15:05-15:10",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "15:10-15:15",
+      "error_count": 24,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "15:15-15:20",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "15:20-15:25",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "15:25-15:30",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "15:30-15:35",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "15:35-15:40",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "15:40-15:45",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "15:45-15:50",
+      "error_count": 24,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "15:50-15:55",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "15:55-16:00",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "16:00-16:05",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "16:05-16:10",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "16:10-16:15",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "16:15-16:20",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "16:20-16:25",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "16:25-16:30",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "16:30-16:35",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "16:35-16:40",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "16:40-16:45",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "16:45-16:50",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "16:50-16:55",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "16:55-17:00",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "17:00-17:05",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "17:05-17:10",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "17:10-17:15",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "17:15-17:20",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "17:20-17:25",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "17:25-17:30",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "17:30-17:35",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "17:35-17:40",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "17:40-17:45",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "17:45-17:50",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "17:50-17:55",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "17:55-18:00",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "18:00-18:05",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "18:05-18:10",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "18:10-18:15",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "18:15-18:20",
+      "error_count": 26,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "18:20-18:25",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "18:25-18:30",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "18:30-18:35",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "18:35-18:40",
+      "error_count": 23,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "18:40-18:45",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "18:45-18:50",
+      "error_count": 24,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "18:50-18:55",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "18:55-19:00",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "19:00-19:05",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "19:05-19:10",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "19:10-19:15",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "19:15-19:20",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "19:20-19:25",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "19:25-19:30",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "19:30-19:35",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "19:35-19:40",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "19:40-19:45",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "19:45-19:50",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "19:50-19:55",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "19:55-20:00",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "20:00-20:05",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "20:05-20:10",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "20:10-20:15",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "20:15-20:20",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "20:20-20:25",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "20:25-20:30",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "20:30-20:35",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "20:35-20:40",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "20:40-20:45",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "20:45-20:50",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "20:50-20:55",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "20:55-21:00",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "21:00-21:05",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "21:10-21:15",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "21:15-21:20",
+      "error_count": 28,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "21:20-21:25",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "21:30-21:35",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "21:35-21:40",
+      "error_count": 24,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "21:40-21:45",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "21:45-21:50",
+      "error_count": 23,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "21:50-21:55",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "21:55-22:00",
+      "error_count": 23,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "22:00-22:05",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "22:05-22:10",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "22:10-22:15",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "22:20-22:25",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "22:25-22:30",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "22:30-22:35",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "22:35-22:40",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "22:40-22:45",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "22:45-22:50",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "22:50-22:55",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "22:55-23:00",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "23:00-23:05",
+      "error_count": 25,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "23:05-23:10",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "23:10-23:15",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "23:15-23:20",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "23:20-23:25",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "23:25-23:30",
+      "error_count": 26,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "23:30-23:35",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "23:35-23:40",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "23:40-23:45",
+      "error_count": 29,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "23:45-23:50",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "23:50-23:55",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "23:55-00:00",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "00:00-00:05",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "00:05-00:10",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "00:10-00:15",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "00:15-00:20",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "00:20-00:25",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "00:25-00:30",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "00:30-00:35",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "00:35-00:40",
+      "error_count": 23,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "00:40-00:45",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "00:45-00:50",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "00:50-00:55",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "00:55-01:00",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "01:00-01:05",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "01:05-01:10",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "01:10-01:15",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "01:15-01:20",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "01:20-01:25",
+      "error_count": 25,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "01:25-01:30",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "01:30-01:35",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "01:35-01:40",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "01:40-01:45",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "01:45-01:50",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "01:50-01:55",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "01:55-02:00",
+      "error_count": 25,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "02:00-02:05",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "02:05-02:10",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "02:10-02:15",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "02:15-02:20",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "02:20-02:25",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "02:25-02:30",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "02:30-02:35",
+      "error_count": 28,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "02:35-02:40",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "02:40-02:45",
+      "error_count": 24,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "02:45-02:50",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "02:50-02:55",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "02:55-03:00",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "03:00-03:05",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "03:05-03:10",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "03:10-03:15",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "03:20-03:25",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "03:25-03:30",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "03:30-03:35",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "03:35-03:40",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "03:40-03:45",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "03:45-03:50",
+      "error_count": 27,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "03:50-03:55",
+      "error_count": 27,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "03:55-04:00",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "04:00-04:05",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "04:05-04:10",
+      "error_count": 25,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "04:10-04:15",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "04:15-04:20",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "04:20-04:25",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "04:25-04:30",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "04:30-04:35",
+      "error_count": 24,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "04:35-04:40",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "04:40-04:45",
+      "error_count": 24,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "04:45-04:50",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "04:55-05:00",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "05:00-05:05",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "05:05-05:10",
+      "error_count": 24,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "05:10-05:15",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "05:15-05:20",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "05:20-05:25",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "05:25-05:30",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "05:30-05:35",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "05:35-05:40",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "05:40-05:45",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "05:45-05:50",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "05:50-05:55",
+      "error_count": 21,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "05:55-06:00",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "06:00-06:05",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "06:15-06:20",
+      "error_count": 30,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "06:20-06:25",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "06:25-06:30",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "06:30-06:35",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "06:35-06:40",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "06:40-06:45",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "06:45-06:50",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "06:50-06:55",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "06:55-07:00",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "07:00-07:05",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "07:05-07:10",
+      "error_count": 20,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "07:10-07:15",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "07:15-07:20",
+      "error_count": 26,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "07:20-07:25",
+      "error_count": 27,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "07:25-07:30",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "07:30-07:35",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "07:35-07:40",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "07:40-07:45",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "07:45-07:50",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "07:50-07:55",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "07:55-08:00",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:00-08:05",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:05-08:10",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:10-08:15",
+      "error_count": 18,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:15-08:20",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:20-08:25",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:25-08:30",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:30-08:35",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:35-08:40",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:40-08:45",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:45-08:50",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:50-08:55",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "08:55-09:00",
+      "error_count": 17,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:05-09:10",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:10-09:15",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:15-09:20",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:20-09:25",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:30-09:35",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:40-09:45",
+      "error_count": 22,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "09:45-09:50",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:10-10:15",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:15-10:20",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:20-10:25",
+      "error_count": 15,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:25-10:30",
+      "error_count": 19,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:30-10:35",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "10:55-11:00",
+      "error_count": 16,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "11:30-11:35",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "11:45-11:50",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "12:25-12:30",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "13:20-13:25",
+      "error_count": 14,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "14:15-14:20",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "14:30-14:35",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/payments",
+      "time_window": "16:10-16:15",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/payments",
+      "timestamp": "2025-01-17T05:50:00Z",
+      "baseline_avg_ms": 446.39,
+      "window_avg_ms": 1331,
+      "severity": "high"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/search",
+      "time_window": "09:05-09:10",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/search",
+      "time_window": "11:00-11:05",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/search",
+      "time_window": "20:10-20:15",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/search",
+      "time_window": "23:00-23:05",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/search",
+      "time_window": "23:50-23:55",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/search",
+      "time_window": "00:05-00:10",
+      "error_count": 13,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/search",
+      "time_window": "05:05-05:10",
+      "error_count": 12,
+      "severity": "critical"
+    },
+    {
+      "type": "error_cluster",
+      "endpoint": "/api/search",
+      "time_window": "06:30-06:35",
+      "error_count": 11,
+      "severity": "critical"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-16T20:25:00Z",
+      "baseline_avg_ms": 706.34,
+      "window_avg_ms": 2411,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-17T00:50:00Z",
+      "baseline_avg_ms": 706.34,
+      "window_avg_ms": 1683,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/analytics",
+      "timestamp": "2025-01-17T01:05:00Z",
+      "baseline_avg_ms": 706.34,
+      "window_avg_ms": 1542,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/comments",
+      "timestamp": "2025-01-17T01:20:00Z",
+      "baseline_avg_ms": 160.32,
+      "window_avg_ms": 413.5,
+      "severity": "high"
+    },
+    {
+      "type": "response_time_degradation",
+      "endpoint": "/api/comments",
+      "timestamp": "2025-01-17T03:05:00Z",
+      "baseline_avg_ms": 160.32,
+      "window_avg_ms": 485,
+      "severity": "high"
+    }
+  ],
+  "ui_aux": {
+    "endpointHourAvgMs": {
+      "/api/users": {
+        "08:00": 184.41,
+        "09:00": 181.11,
+        "10:00": 180.92,
+        "11:00": 184.35,
+        "12:00": 181.97,
+        "13:00": 185.19,
+        "14:00": 182.03,
+        "15:00": 182.35,
+        "16:00": 182.86,
+        "17:00": 184.54,
+        "18:00": 186.48,
+        "19:00": 182.18,
+        "20:00": 183.68,
+        "21:00": 180.01,
+        "22:00": 182.65,
+        "23:00": 187.97,
+        "00:00": 187.21,
+        "01:00": 177.34,
+        "02:00": 181.47,
+        "03:00": 180.35,
+        "04:00": 180.64,
+        "05:00": 181.53,
+        "06:00": 180.6,
+        "07:00": 180.68
+      },
+      "/api/auth": {
+        "08:00": 277.77,
+        "09:00": 275.01,
+        "10:00": 275.32,
+        "11:00": 279.73,
+        "12:00": 273.18,
+        "13:00": 278.68,
+        "14:00": 281.94,
+        "15:00": 274.94,
+        "16:00": 282.59,
+        "17:00": 280.96,
+        "18:00": 280.56,
+        "19:00": 272.65,
+        "20:00": 278.77,
+        "21:00": 282.53,
+        "22:00": 279.15,
+        "23:00": 273.44,
+        "00:00": 287.74,
+        "01:00": 268.25,
+        "02:00": 279.05,
+        "03:00": 278.66,
+        "04:00": 273.14,
+        "05:00": 274.86,
+        "06:00": 274.49,
+        "07:00": 278.9
+      },
+      "/api/posts": {
+        "08:00": 228.96,
+        "09:00": 225.04,
+        "10:00": 223.94,
+        "11:00": 219.78,
+        "12:00": 226.36,
+        "13:00": 228.29,
+        "14:00": 224.57,
+        "15:00": 220.58,
+        "16:00": 223.52,
+        "17:00": 223.57,
+        "18:00": 230.95,
+        "19:00": 221.51,
+        "20:00": 228.25,
+        "21:00": 221.08,
+        "22:00": 229.36,
+        "23:00": 224.99,
+        "00:00": 233.11,
+        "01:00": 221.49,
+        "02:00": 222.23,
+        "03:00": 230.34,
+        "04:00": 215.8,
+        "05:00": 224.76,
+        "06:00": 223,
+        "07:00": 223.44
+      },
+      "/api/payments": {
+        "08:00": 443.52,
+        "09:00": 443.66,
+        "10:00": 447.1,
+        "11:00": 450.91,
+        "12:00": 445.75,
+        "13:00": 447.19,
+        "14:00": 462.93,
+        "15:00": 437.35,
+        "16:00": 439.97,
+        "17:00": 445.28,
+        "18:00": 448.62,
+        "19:00": 452.52,
+        "20:00": 447.08,
+        "21:00": 448.14,
+        "22:00": 449.68,
+        "23:00": 444.9,
+        "00:00": 445.04,
+        "01:00": 438.72,
+        "02:00": 455.68,
+        "03:00": 447.66,
+        "04:00": 438.13,
+        "05:00": 439.64,
+        "06:00": 448.7,
+        "07:00": 443.93
+      },
+      "/api/search": {
+        "08:00": 312.7,
+        "09:00": 312.93,
+        "10:00": 311.99,
+        "11:00": 311.93,
+        "12:00": 319.24,
+        "13:00": 311.78,
+        "14:00": 318.56,
+        "15:00": 311.19,
+        "16:00": 302.79,
+        "17:00": 308.3,
+        "18:00": 307.47,
+        "19:00": 312.09,
+        "20:00": 313.37,
+        "21:00": 311.65,
+        "22:00": 311.61,
+        "23:00": 315.67,
+        "00:00": 312.17,
+        "01:00": 311.7,
+        "02:00": 330.32,
+        "03:00": 312.62,
+        "04:00": 318.42,
+        "05:00": 313.51,
+        "06:00": 316.39,
+        "07:00": 307.67
+      },
+      "/api/analytics": {
+        "08:00": 704.25,
+        "09:00": 707.33,
+        "10:00": 705.46,
+        "11:00": 683.72,
+        "12:00": 708.6,
+        "13:00": 714.43,
+        "14:00": 707.22,
+        "15:00": 726.15,
+        "16:00": 695.35,
+        "17:00": 699.3,
+        "18:00": 722.9,
+        "19:00": 714.19,
+        "20:00": 735.76,
+        "21:00": 707.67,
+        "22:00": 703.46,
+        "23:00": 716.17,
+        "00:00": 716.13,
+        "01:00": 691.99,
+        "02:00": 722.86,
+        "03:00": 681.17,
+        "04:00": 712.36,
+        "05:00": 686.38,
+        "06:00": 686.24,
+        "07:00": 703.09
+      },
+      "/api/reports": {
+        "08:00": 1414.27,
+        "09:00": 1441.22,
+        "10:00": 1391.99,
+        "11:00": 1412.85,
+        "12:00": 1380.42,
+        "13:00": 1416.49,
+        "14:00": 1378.47,
+        "15:00": 1377.45,
+        "16:00": 1375.88,
+        "17:00": 1404.86,
+        "18:00": 1432.11,
+        "19:00": 1398.63,
+        "20:00": 1350.37,
+        "21:00": 1393.35,
+        "22:00": 1416.02,
+        "23:00": 1400.42,
+        "00:00": 1383.23,
+        "01:00": 1392.68,
+        "02:00": 1397.8,
+        "03:00": 1380.16,
+        "04:00": 1390.72,
+        "05:00": 1405.08,
+        "06:00": 1427.78,
+        "07:00": 1406.64
+      },
+      "/api/comments": {
+        "08:00": 160.63,
+        "09:00": 161.33,
+        "10:00": 159.9,
+        "11:00": 160.52,
+        "12:00": 157.56,
+        "13:00": 158.53,
+        "14:00": 160.53,
+        "15:00": 164,
+        "16:00": 160.84,
+        "17:00": 159.47,
+        "18:00": 158.46,
+        "19:00": 161.58,
+        "20:00": 161.24,
+        "21:00": 155.31,
+        "22:00": 163.58,
+        "23:00": 156.59,
+        "00:00": 163.27,
+        "01:00": 162.71,
+        "02:00": 162.52,
+        "03:00": 159.2,
+        "04:00": 157.56,
+        "05:00": 162.93,
+        "06:00": 160.23,
+        "07:00": 159.73
+      }
+    }
+  }
+}
