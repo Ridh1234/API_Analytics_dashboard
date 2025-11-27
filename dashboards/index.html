@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>API Analytics Dashboard</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script defer src="app.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <rect width="32" height="32" rx="8" fill="url(#grad)"/>
+          <path d="M10 22V10h4l4 6 4-6h4v12h-4v-7l-4 5-4-5v7h-4z" fill="#fff"/>
+          <defs><linearGradient id="grad" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+        </svg>
+        <h1>API Analytics</h1>
+      </div>
+      <p class="subtitle">Advanced performance monitoring & insights</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- Controls -->
+    <section class="controls glass-card">
+      <div class="control-row">
+        <div class="upload-wrapper">
+          <label for="datasetInput" class="upload-btn dataset-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/>
+            </svg>
+            <span>Upload Dataset (Raw Logs)</span>
+            <input type="file" id="datasetInput" accept="application/json" hidden/>
+          </label>
+        </div>
+        <div class="upload-wrapper">
+          <label for="analyticsInput" class="upload-btn analytics-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+            </svg>
+            <span>Upload Analytics JSON</span>
+            <input type="file" id="analyticsInput" accept="application/json" hidden/>
+          </label>
+        </div>
+        <button id="downloadBtn" class="btn-download" disabled>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+          </svg>
+          <span>Download Results</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- KPI Cards -->
+    <section class="kpi-grid">
+      <div class="kpi-card glass-card">
+        <div class="kpi-icon requests">📡</div>
+        <div class="kpi-content">
+          <span class="kpi-label">Total Requests</span>
+          <span id="totalRequests" class="kpi-value metric">—</span>
+        </div>
+      </div>
+      <div class="kpi-card glass-card">
+        <div class="kpi-icon response">⚡</div>
+        <div class="kpi-content">
+          <span class="kpi-label">Avg Response</span>
+          <span id="avgResp" class="kpi-value metric">—</span>
+          <span class="kpi-unit">ms</span>
+        </div>
+      </div>
+      <div class="kpi-card glass-card">
+        <div class="kpi-icon errors">⚠️</div>
+        <div class="kpi-content">
+          <span class="kpi-label">Error Rate</span>
+          <span id="errorRate" class="kpi-value metric">—</span>
+          <span class="kpi-unit">%</span>
+        </div>
+      </div>
+      <div class="kpi-card glass-card">
+        <div class="kpi-icon cost">💰</div>
+        <div class="kpi-content">
+          <span class="kpi-label">Total Cost</span>
+          <span id="totalCost" class="kpi-value metric">—</span>
+          <span class="kpi-unit">USD</span>
+        </div>
+      </div>
+      <div class="kpi-card glass-card">
+        <div class="kpi-icon endpoints">🔗</div>
+        <div class="kpi-content">
+          <span class="kpi-label">Endpoints</span>
+          <span id="endpointCount" class="kpi-value metric">—</span>
+        </div>
+      </div>
+      <div class="kpi-card glass-card">
+        <div class="kpi-icon anomalies">🚨</div>
+        <div class="kpi-content">
+          <span class="kpi-label">Anomalies</span>
+          <span id="anomalyCount" class="kpi-value metric">—</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Performance Gauges -->
+    <section class="gauges-section">
+      <h2 class="section-title">Performance Gauges</h2>
+      <div class="gauges-grid">
+        <div class="gauge-card glass-card">
+          <canvas id="responseGauge" width="200" height="200"></canvas>
+          <div class="gauge-label">Response Time Health</div>
+        </div>
+        <div class="gauge-card glass-card">
+          <canvas id="errorGauge" width="200" height="200"></canvas>
+          <div class="gauge-label">Error Rate Health</div>
+        </div>
+        <div class="gauge-card glass-card">
+          <canvas id="throughputGauge" width="200" height="200"></canvas>
+          <div class="gauge-label">Throughput Score</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Traffic Flow -->
+    <section class="traffic-section glass-card">
+      <h2 class="section-title">Traffic Flow</h2>
+      <div class="traffic-container">
+        <canvas id="trafficFlow" height="200"></canvas>
+      </div>
+    </section>
+
+    <!-- Heatmap -->
+    <section class="heatmap-section glass-card">
+      <h2 class="section-title">Response Time Heatmap (Endpoint × Hour)</h2>
+      <div class="heatmap-container">
+        <canvas id="heatmapChart" height="300"></canvas>
+      </div>
+      <div class="heatmap-legend">
+        <span class="legend-item"><span class="legend-color fast"></span> Fast (&lt;200ms)</span>
+        <span class="legend-item"><span class="legend-color normal"></span> Normal (200-500ms)</span>
+        <span class="legend-item"><span class="legend-color slow"></span> Slow (500-1000ms)</span>
+        <span class="legend-item"><span class="legend-color critical"></span> Critical (&gt;1000ms)</span>
+      </div>
+    </section>
+
+    <!-- Charts Row -->
+    <section class="charts-row">
+      <div class="chart-card glass-card">
+        <h3>Hourly Distribution</h3>
+        <canvas id="hourlyChart"></canvas>
+      </div>
+      <div class="chart-card glass-card">
+        <h3>Cost Breakdown</h3>
+        <canvas id="costDonut"></canvas>
+      </div>
+    </section>
+
+    <!-- Second Charts Row -->
+    <section class="charts-row">
+      <div class="chart-card glass-card">
+        <h3>Cost by Endpoint</h3>
+        <canvas id="costChart"></canvas>
+      </div>
+      <div class="chart-card glass-card">
+        <h3>Top Users</h3>
+        <canvas id="topUsersChart"></canvas>
+      </div>
+    </section>
+
+    <!-- Endpoint Performance Radar -->
+    <section class="radar-section glass-card">
+      <h2 class="section-title">Endpoint Performance Radar</h2>
+      <div class="radar-container">
+        <canvas id="radarChart"></canvas>
+      </div>
+    </section>
+
+    <!-- Anomaly Timeline -->
+    <section class="anomaly-section glass-card">
+      <h2 class="section-title">Anomaly Timeline</h2>
+      <div id="anomalyTimeline" class="anomaly-timeline">
+        <div class="empty-state">No anomalies detected</div>
+      </div>
+    </section>
+
+    <!-- Recommendations & Issues -->
+    <section class="insights-row">
+      <div class="insight-card glass-card">
+        <h3><span class="icon">💡</span> Recommendations</h3>
+        <ul id="recs" class="insight-list"></ul>
+      </div>
+      <div class="insight-card glass-card">
+        <h3><span class="icon">🔥</span> Performance Issues</h3>
+        <ul id="issues" class="insight-list"></ul>
+      </div>
+    </section>
+
+    <!-- Endpoint Stats Table -->
+    <section class="table-section glass-card">
+      <h2 class="section-title">Endpoint Statistics</h2>
+      <div class="table-container">
+        <table id="endpointTable">
+          <thead>
+            <tr>
+              <th>Endpoint</th>
+              <th>Requests</th>
+              <th>Avg (ms)</th>
+              <th>Min (ms)</th>
+              <th>Max (ms)</th>
+              <th>Errors</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Loading Overlay -->
+  <div id="loadingOverlay" class="overlay hidden">
+    <div class="loader">
+      <div class="loader-ring"></div>
+      <div class="loader-ring"></div>
+      <div class="loader-ring"></div>
+    </div>
+    <div class="overlay-text">Analyzing dataset...</div>
+    <div class="progress-bar">
+      <div class="progress-fill"></div>
+    </div>
+  </div>
+
+  <footer>
+  </footer>
+</body>
+</html>
